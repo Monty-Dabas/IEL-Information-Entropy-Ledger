@@ -1,5 +1,7 @@
 # Covariant IEL
 
+**[Evidence before action](APPLICATION_GATE.md)** brings the all-completions theorem to AI, energy, education, payments and networking. Try the twelve exact examples with the shared application gate.
+
 **Can a detector tell two explanations apart?** Suppose the possible outputs are (1, 2) and (1, −2). A detector that sees only the first coordinate reports 1 in either case. Rotate each intact preparation by a quarter-turn. The same detector now reads −2 or +2. A second setup permits only a sign flip of the hidden coordinate. Every possible sequence of those flips still gives 1.
 
 The verifier finds the first distinguishing experiment in the first setup and a proof of persistent blindness in the second. These are synthetic exact experiments on specified matrices. Hardware calibration and the ability to rerun a preparation are external requirements.

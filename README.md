@@ -1,5 +1,7 @@
 # IEL-1: Don't Trust the Ledger. Replay It.
 
+**Trust you can check.** Imagine AI answers, financial records and public-service results arriving with an explanation you can replay. The [Covariant IEL application gate](covariant/APPLICATION_GATE.md) checks a declared numeric claim, asks for missing evidence, rejects contradictions and records each outcome. [Run twelve examples](covariant/APPLICATION_GATE.md#try-it).
+
 <!-- latest-research-navigation:start -->
 **[Covariant IEL — how much can a detector actually verify?](covariant/README.md)** A detector reads 1 for both (1, 2) and (1, −2). The verifier finds a permitted quarter-turn that separates them, or proves the available operations leave the difference hidden. It also distinguishes a calibrated change of units from a physical stretch in the model. [Proofs T1–T10](covariant/THEOREM.md) · [15 exact synthetic comparisons](covariant/examples/certificate.json). Run `python3.12 -B -m covariant check` from this directory. The original IEL-1 ledger and its scalar invariant remain compatible.
 
