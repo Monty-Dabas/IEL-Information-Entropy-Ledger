@@ -34,6 +34,15 @@ python3.12 -B -m covariant check-field
 python3.12 -B -m unittest covariant.test_seam_field -v
 ```
 
+## Action selection and symmetry breaking
+
+[Recognition-cost uniqueness theorem, exact nonuniqueness controls and full EMK bifurcation](ACTION_SELECTION.md). The action is selected conditionally by a full recognition-cost identity; covariance and weak-field matching alone admit counterexamples.
+
+```sh
+python3.12 -B -m covariant check-action
+python3.12 -B -m unittest covariant.test_action_selection -v
+```
+
 ## Run from the repository root
 
 Use Python 3.12 with the standard library. The following commands rebuild the 15-event journal in a temporary directory, inspect a single case and exercise the theorem controls.

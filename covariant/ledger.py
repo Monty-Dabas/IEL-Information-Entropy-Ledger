@@ -10,6 +10,7 @@ from .seam import SCHEMA, compile_seams, evaluate_seam
 from .gel import SCHEMA as GEL_SCHEMA, compile_gel, evaluate_gel
 from .quantum_seam import SCHEMA as Q_SCHEMA, compile_quantum, evaluate_quantum
 from .seam_field import SCHEMA as FIELD_SCHEMA, compile_field, evaluate_field
+from .action_selection import SCHEMA as ACTION_SCHEMA, compile_action, evaluate_action
 
 
 def _reject(value):
@@ -36,8 +37,9 @@ def transitions(plan, observations):
     gel = plan.get("schema") == GEL_SCHEMA
     quantum = plan.get("schema") == Q_SCHEMA
     field = plan.get("schema") == FIELD_SCHEMA
-    cases = compile_field(plan) if field else (compile_quantum(plan) if quantum else (compile_gel(plan) if gel else (compile_seams(plan) if seam else compile_plan(plan))))
-    derive = evaluate_field if field else (evaluate_quantum if quantum else (evaluate_gel if gel else (evaluate_seam if seam else evaluate)))
+    action = plan.get("schema") == ACTION_SCHEMA
+    cases = compile_action(plan) if action else (compile_field(plan) if field else (compile_quantum(plan) if quantum else (compile_gel(plan) if gel else (compile_seams(plan) if seam else compile_plan(plan)))))
+    derive = evaluate_action if action else (evaluate_field if field else (evaluate_quantum if quantum else (evaluate_gel if gel else (evaluate_seam if seam else evaluate))))
     digest = sha256_str(canonical_json(plan))
     require(type(observations) is list and len(observations) == len(cases),
             "wrong number of observations")
@@ -83,7 +85,7 @@ def replay(folder, plan, head=None):
         require(canonical_json(rec) == canonical_json(expected), f"event {i} fails typed replay")
         previous = entry.commit_hash
         r = tau.payload["report"]
-        if plan["schema"] in (GEL_SCHEMA,Q_SCHEMA,FIELD_SCHEMA):
+        if plan["schema"] in (GEL_SCHEMA,Q_SCHEMA,FIELD_SCHEMA,ACTION_SCHEMA):
             results.append({"id": data[i-1]["id"], "kind": r["kind"],
                             "decision":r["decision"],"certified":r["certified"]})
             continue
@@ -113,6 +115,6 @@ def replay(folder, plan, head=None):
             "incorrect state snapshot")
     if head is not None:
         require(previous == head, "external head mismatch")
-    flag = {GEL_SCHEMA:"all_gel_certified", SCHEMA:"all_seams_certified", Q_SCHEMA:"all_quantum_certified", FIELD_SCHEMA:"all_field_certified"}.get(plan["schema"],"all_joint_certified")
+    flag = {GEL_SCHEMA:"all_gel_certified", SCHEMA:"all_seams_certified", Q_SCHEMA:"all_quantum_certified", FIELD_SCHEMA:"all_field_certified", ACTION_SCHEMA:"all_action_certified"}.get(plan["schema"],"all_joint_certified")
     return {"state": state.to_dict(), "head": previous, "head_compared": head is not None,
             "cases": results, flag: all(x["certified"] for x in results)}
