@@ -16,6 +16,15 @@ python3.12 -B -m covariant check-seams
 python3.12 -B -m unittest covariant.test_gel covariant.test_seam -v
 ```
 
+## Quantum seam flagship
+
+[Physical order-response model and constrained process reconstruction](QUANTUM_SEAM.md). Inspect a predicted order-dependent probability, recover a proper rotation from two complete probe outputs, and replay independent negative controls against the IEL ledger.
+
+```sh
+python3.12 -B -m covariant check-quantum-seam
+python3.12 -B -m unittest covariant.test_quantum_seam -v
+```
+
 ## Run from the repository root
 
 Use Python 3.12 with the standard library. The following commands rebuild the 15-event journal in a temporary directory, inspect a single case and exercise the theorem controls.

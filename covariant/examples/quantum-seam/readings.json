@@ -1,0 +1,102 @@
+[
+  {
+    "id": "recover-two",
+    "readings": [
+      [
+        "3/5",
+        "4/5",
+        0
+      ],
+      [
+        "-12/25",
+        "9/25",
+        "4/5"
+      ]
+    ]
+  },
+  {
+    "id": "holdout",
+    "readings": [
+      [
+        "3/5",
+        "4/5",
+        0
+      ],
+      [
+        "-12/25",
+        "9/25",
+        "4/5"
+      ],
+      [
+        "16/25",
+        "-12/25",
+        "3/5"
+      ]
+    ]
+  },
+  {
+    "id": "one-probe",
+    "readings": [
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "dephasing",
+    "readings": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "reflection",
+    "readings": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ]
+  },
+  {
+    "id": "mixed-order",
+    "x_after_xz": "16/25",
+    "x_after_zx": 0
+  },
+  {
+    "id": "zero-axis",
+    "x_after_xz": 0,
+    "x_after_zx": 0
+  },
+  {
+    "id": "reverse-sign",
+    "x_after_xz": "-16/25",
+    "x_after_zx": 0
+  },
+  {
+    "id": "bad-order",
+    "x_after_xz": 0,
+    "x_after_zx": 0
+  }
+]

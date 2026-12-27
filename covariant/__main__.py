@@ -11,6 +11,7 @@ from .ledger import build, read, replay
 from .model import compile_plan, evaluate, require
 from .seam import compile_seams, evaluate_seam
 from .gel import compile_gel, evaluate_gel
+from .quantum_seam import compile_quantum, evaluate_quantum
 
 HERE = Path(__file__).parent / "examples"
 
@@ -32,6 +33,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="operation", required=True)
     sub.add_parser("check", help="reproduce the published synthetic certificate")
+    sub.add_parser("check-quantum-seam", help="rebuild quantum seam certificate")
+    sub.add_parser("quantum-seam", help="inspect one quantum seam case").add_argument("label")
     sub.add_parser("check-gel", help="rebuild the GEL certificate")
     sub.add_parser("gel", help="inspect a GEL certificate").add_argument("label")
     sub.add_parser("check-seams", help="rebuild the exact tower examples")
@@ -53,6 +56,15 @@ def main():
             result = check()
         elif args.operation == "check-seams":
             result = check(HERE / "seams")
+        elif args.operation == "check-quantum-seam":
+            result = check(HERE / "quantum-seam")
+        elif args.operation == "quantum-seam":
+            examples = HERE / "quantum-seam"
+            check(examples)
+            cases = compile_quantum(read(examples / "plan.json"))
+            require(args.label in cases,"unknown quantum seam case")
+            observation = next(x for x in read(examples / "readings.json") if x["id"] == args.label)
+            result = {"observation":observation,"report":evaluate_quantum(cases[args.label],observation)}
         elif args.operation == "check-gel":
             result = check(HERE / "gel")
         elif args.operation == "gel":
