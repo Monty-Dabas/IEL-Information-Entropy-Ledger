@@ -17,6 +17,10 @@ jobs:
         run: python3.12 -IB global_applications.py
       - name: Replay relational-science history distinction and altered-record control
         run: python3.12 -B relational_science_demo.py --verify relational_science_demo_result.json
+      - name: Check covariant IEL and mathematical witnesses
+        run: |
+          python3.12 -B -m covariant check
+          python3.12 -B -m unittest covariant.test_covariant -v
       - name: Verify the published demonstration ledger
         run: python iel1_cli_v2.py verify --dir demo_ledger
       - name: Reproduce the documented ledger transitions
