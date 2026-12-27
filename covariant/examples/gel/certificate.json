@@ -1,0 +1,132 @@
+{
+  "all_gel_certified": false,
+  "cases": [
+    {
+      "certified": true,
+      "decision": "RECOVERED",
+      "id": "full",
+      "kind": "recovery"
+    },
+    {
+      "certified": false,
+      "decision": "UNDERDETERMINED",
+      "id": "hidden",
+      "kind": "recovery"
+    },
+    {
+      "certified": false,
+      "decision": "INCONSISTENT",
+      "id": "impossible",
+      "kind": "recovery"
+    },
+    {
+      "certified": false,
+      "decision": "SINGULAR",
+      "id": "singular",
+      "kind": "recovery"
+    },
+    {
+      "certified": true,
+      "decision": "RECOVERED",
+      "id": "redundant",
+      "kind": "recovery"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "change-of-generator",
+      "kind": "jet"
+    },
+    {
+      "certified": false,
+      "decision": "OBSTRUCTED",
+      "id": "wrong-generator",
+      "kind": "jet"
+    },
+    {
+      "certified": true,
+      "decision": "FLAT",
+      "id": "flat-square",
+      "kind": "square"
+    },
+    {
+      "certified": false,
+      "decision": "CURVED",
+      "id": "curved-square",
+      "kind": "square"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "return-from-memory",
+      "kind": "cut"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "zero-cut",
+      "kind": "cut"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "zero-product-hidden",
+      "kind": "cut"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "circular",
+      "kind": "euler"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "hyperbolic",
+      "kind": "euler"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "nilpotent",
+      "kind": "euler"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "zero",
+      "kind": "euler"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "positive-return",
+      "kind": "completion"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "zero-return",
+      "kind": "completion"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "half-turn",
+      "kind": "completion"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "negative-return",
+      "kind": "completion"
+    }
+  ],
+  "head": "00b56e110f656d0f485fd384c5475e354d294b2d68572a00f96befe92617c587",
+  "head_compared": true,
+  "state": {
+    "E": 40,
+    "I": 42,
+    "theta": 20
+  }
+}

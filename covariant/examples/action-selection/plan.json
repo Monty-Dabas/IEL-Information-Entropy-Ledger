@@ -1,0 +1,117 @@
+{
+  "schema": "covariant-iel/action-selection-1",
+  "cases": [
+    {
+      "id": "quadratic",
+      "kind": "additivity",
+      "gamma": 0
+    },
+    {
+      "id": "quadratic-recognition",
+      "kind": "ledger",
+      "gamma": 0,
+      "pairing": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "quartic",
+      "kind": "additivity",
+      "gamma": "1/4"
+    },
+    {
+      "id": "quartic-recognition",
+      "kind": "ledger",
+      "gamma": "1/4",
+      "pairing": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "old-threshold",
+      "kind": "radial",
+      "mu": 1,
+      "gamma": 0
+    },
+    {
+      "id": "shifted-threshold",
+      "kind": "radial",
+      "mu": 1,
+      "gamma": "1/4"
+    },
+    {
+      "id": "stronger-negative-mode",
+      "kind": "radial",
+      "mu": 1,
+      "gamma": "1/4"
+    },
+    {
+      "id": "false-index",
+      "kind": "radial",
+      "mu": 1,
+      "gamma": "1/4"
+    },
+    {
+      "id": "finite-calibration-blindness",
+      "kind": "blind",
+      "nodes": [
+        1,
+        2
+      ],
+      "epsilon": "1/1000"
+    },
+    {
+      "id": "symmetric",
+      "kind": "bifurcation",
+      "source": 3
+    },
+    {
+      "id": "positive",
+      "kind": "bifurcation",
+      "source": 3
+    },
+    {
+      "id": "negative",
+      "kind": "bifurcation",
+      "source": 3
+    },
+    {
+      "id": "wrong-branch",
+      "kind": "bifurcation",
+      "source": 3
+    },
+    {
+      "id": "first-critical",
+      "kind": "bifurcation",
+      "source": 2
+    },
+    {
+      "id": "heldout-pass",
+      "kind": "calibrate",
+      "mu": 1,
+      "z_train": 1,
+      "z_test": "3/2"
+    },
+    {
+      "id": "heldout-fail",
+      "kind": "calibrate",
+      "mu": 1,
+      "z_train": 1,
+      "z_test": "3/2"
+    }
+  ]
+}

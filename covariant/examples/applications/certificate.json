@@ -1,0 +1,588 @@
+[
+  {
+    "head": "6de8faa55b5d53cb11139a3ba03dc163855aa35caa438736fd61fb949e50cab9",
+    "record": {
+      "entry": {
+        "commit_hash": "6de8faa55b5d53cb11139a3ba03dc163855aa35caa438736fd61fb949e50cab9",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "2e7813d945dadb26c9bb44af95f05ab7275d923590b990fe7e73fdfbfc9be0e1",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "ai-library",
+            "question": "How many books may a student borrow?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "books"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 2,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              2,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "ai-library",
+            "value": 2
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "8f1c2a5700601120fa4cd7b502637689c706fff27e4f76a5360095d9bb178afe",
+    "record": {
+      "entry": {
+        "commit_hash": "8f1c2a5700601120fa4cd7b502637689c706fff27e4f76a5360095d9bb178afe",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "6b8f0f1e910b74d49cb08506eea60ffb6557fc992d7080b8948c28303d32b860",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "ai-library",
+            "question": "How many books may a student borrow?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "books"
+          },
+          "decision": "REJECT_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": null,
+          "report": {
+            "add_joint_rows": [],
+            "contradiction": [
+              "-1/5",
+              1,
+              "1/5"
+            ],
+            "minimum_extra_joint": 0,
+            "strict_error_radius": "1/2",
+            "verdict": "INCOMPATIBLE"
+          },
+          "request": {
+            "claim_id": "ai-library",
+            "value": 5
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "69e74229d3d0056c504663dda989242b457fcbf69a0d09da35bfe7b4f9276524",
+    "record": {
+      "entry": {
+        "commit_hash": "69e74229d3d0056c504663dda989242b457fcbf69a0d09da35bfe7b4f9276524",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "aedb4a2cb6d6b9bbd5ee09f1341a4b7aae0c31aa4ec221cbb94e03619e505f83",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "ai-missing",
+            "question": "How many extra books may a student borrow?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "books"
+          },
+          "decision": "REQUEST_EVIDENCE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": null,
+          "report": {
+            "add_joint_rows": [
+              [
+                0,
+                1,
+                -2
+              ]
+            ],
+            "conflicting_pair": [
+              2,
+              3,
+              1
+            ],
+            "matching_pair": [
+              2,
+              2,
+              1
+            ],
+            "minimum_extra_joint": 1,
+            "verdict": "UNDETERMINED"
+          },
+          "request": {
+            "claim_id": "ai-missing",
+            "value": 2
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "d4a8a91fcb9bc310cc7806243faca78fb98db573da55ab211b3b43f259f6744f",
+    "record": {
+      "entry": {
+        "commit_hash": "d4a8a91fcb9bc310cc7806243faca78fb98db573da55ab211b3b43f259f6744f",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "f6227402d46febad6051e63de45ffd13bc62484a1def9ecc62c1f46e11292d96",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "grid-balance",
+            "question": "What is total generation from both sites?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "MW"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 120,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              120,
+              0,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "grid-balance",
+            "value": 120
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "7a93e9e5198b27494559a12cb4fae2a8d5a80ee91c179c24b409e010ffb5622f",
+    "record": {
+      "entry": {
+        "commit_hash": "7a93e9e5198b27494559a12cb4fae2a8d5a80ee91c179c24b409e010ffb5622f",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "a03b30b3092b453d574d78e8a9c90b435906e68f9193992b178a62c7db727a68",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "grid-site",
+            "question": "What is site B generation?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "MW"
+          },
+          "decision": "REQUEST_EVIDENCE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": null,
+          "report": {
+            "add_joint_rows": [
+              [
+                0,
+                1,
+                -50
+              ]
+            ],
+            "conflicting_pair": [
+              69,
+              51,
+              1
+            ],
+            "matching_pair": [
+              70,
+              50,
+              1
+            ],
+            "minimum_extra_joint": 1,
+            "verdict": "UNDETERMINED"
+          },
+          "request": {
+            "claim_id": "grid-site",
+            "value": 50
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "b633c500430557b5d38648bb3b0b00d78e3b2e8159cb1aafef0a71fca7d99408",
+    "record": {
+      "entry": {
+        "commit_hash": "b633c500430557b5d38648bb3b0b00d78e3b2e8159cb1aafef0a71fca7d99408",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "48aeb90e02848d00483fba4563d05eb0f85e242a9e0579e68619bd1fc29184a8",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "grid-completed",
+            "question": "What is site B after a second meter reading?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "MW"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 50,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              70,
+              50,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "grid-completed",
+            "value": 50
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "1c333ee1ce2363ba0205c08e3f5d153a1c8acf9c685323feea428c2c007a4028",
+    "record": {
+      "entry": {
+        "commit_hash": "1c333ee1ce2363ba0205c08e3f5d153a1c8acf9c685323feea428c2c007a4028",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "ee73cd89b32eb22b958b083f38c8ad4d17f5baf89ce2bc2311d50d859c1c4e7e",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "payment-total",
+            "question": "What total do the two recorded line items imply?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "INR"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 1000,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              250,
+              750,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "payment-total",
+            "value": 1000
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "40cf2127ec08c1b9de250365147098ae298bc91b9e70a18f6f086fbf75e8ae64",
+    "record": {
+      "entry": {
+        "commit_hash": "40cf2127ec08c1b9de250365147098ae298bc91b9e70a18f6f086fbf75e8ae64",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "5a842c079872d54b6f2ce877b0d72c78afa29d2f94e70bcd7ea40fb3d9eb4fc0",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "payment-total",
+            "question": "What total do the two recorded line items imply?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "INR"
+          },
+          "decision": "REJECT_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": null,
+          "report": {
+            "add_joint_rows": [],
+            "contradiction": [
+              "-1/1100",
+              "-1/1100",
+              1,
+              "1/1100"
+            ],
+            "minimum_extra_joint": 0,
+            "strict_error_radius": "50/551",
+            "verdict": "INCOMPATIBLE"
+          },
+          "request": {
+            "claim_id": "payment-total",
+            "value": 1100
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "15bab6cd60a8d590cdcd219e81fb0516d522081f780ff3c50076544f856de3b4",
+    "record": {
+      "entry": {
+        "commit_hash": "15bab6cd60a8d590cdcd219e81fb0516d522081f780ff3c50076544f856de3b4",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "12082b9a08c3fdccd9ad42b0917299580d7f30ba7913b21c7e25617b3ca3b718",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "education-score",
+            "question": "What is the sum of two recorded marks?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "points"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 80,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              35,
+              45,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "education-score",
+            "value": 80
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "16a94f685ecc84eea5bcd98d0f35abf6bace958ae631bfffc794a4aa3eb1c683",
+    "record": {
+      "entry": {
+        "commit_hash": "16a94f685ecc84eea5bcd98d0f35abf6bace958ae631bfffc794a4aa3eb1c683",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "8a6e60e4fa841fb12e3cd92f32677a9c2c526ceccb0e98d956e7110650a45c03",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "conflicting-meter",
+            "question": "What is the meter reading?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "MW"
+          },
+          "decision": "RECHECK_SOURCE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": null,
+          "report": {
+            "contradiction": [
+              -1,
+              1,
+              0
+            ],
+            "verdict": "EVIDENCE_CONFLICT"
+          },
+          "request": {
+            "claim_id": "conflicting-meter",
+            "value": 120
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "b5807b25f1b790633862c11666b19176af1e9dc07b994b3fe255dcda2f27afed",
+    "record": {
+      "entry": {
+        "commit_hash": "b5807b25f1b790633862c11666b19176af1e9dc07b994b3fe255dcda2f27afed",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "a8a0d8aa4923712f52ff39b17ec48e2ef0bbd9ccb7f1d45e7396472064b489b2",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "network-revision",
+            "question": "What is the reduction in declared byte count?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "bytes"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": 320,
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              455,
+              135,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "network-revision",
+            "value": 320
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "a33d202bc7bf8b853568fe4efbb12003f28313c8271316aafc4093b2814e7793",
+    "record": {
+      "entry": {
+        "commit_hash": "a33d202bc7bf8b853568fe4efbb12003f28313c8271316aafc4093b2814e7793",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "729f733e369515d7e4d001e472f1875f814d375f8f6d1ef9cf70777d334baf76",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "case": {
+            "id": "climate-reading",
+            "question": "What is the regional average of two sensor reports?",
+            "source": "Synthetic operator-declared observation",
+            "unit": "index"
+          },
+          "decision": "RELEASE_TYPED_VALUE",
+          "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+          "released_value": "15/2",
+          "report": {
+            "add_joint_rows": [],
+            "matching_pair": [
+              7,
+              8,
+              1
+            ],
+            "minimum_extra_joint": 0,
+            "verdict": "FORCED"
+          },
+          "request": {
+            "claim_id": "climate-reading",
+            "value": "15/2"
+          },
+          "type": "iel-application-gate/1"
+        }
+      }
+    }
+  }
+]

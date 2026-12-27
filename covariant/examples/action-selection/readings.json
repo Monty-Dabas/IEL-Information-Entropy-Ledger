@@ -1,0 +1,113 @@
+[
+  {
+    "id": "quadratic",
+    "q1": 1,
+    "q2": 2
+  },
+  {
+    "id": "quadratic-recognition",
+    "mean": [
+      1,
+      0
+    ],
+    "residual": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "quartic",
+    "q1": 1,
+    "q2": 2
+  },
+  {
+    "id": "quartic-recognition",
+    "mean": [
+      1,
+      0
+    ],
+    "residual": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": "old-threshold",
+    "z": 1,
+    "claimed_index": 0
+  },
+  {
+    "id": "shifted-threshold",
+    "z": 1,
+    "claimed_index": 1
+  },
+  {
+    "id": "stronger-negative-mode",
+    "z": "3/2",
+    "claimed_index": 1
+  },
+  {
+    "id": "false-index",
+    "z": "1/3",
+    "claimed_index": 1
+  },
+  {
+    "id": "finite-calibration-blindness",
+    "heldout": 3
+  },
+  {
+    "id": "symmetric",
+    "h": [
+      0,
+      0,
+      "3/2"
+    ],
+    "claim": "SADDLE"
+  },
+  {
+    "id": "positive",
+    "h": [
+      "1/2",
+      "1/2",
+      "3/2"
+    ],
+    "claim": "MINIMUM"
+  },
+  {
+    "id": "negative",
+    "h": [
+      "-1/2",
+      "-1/2",
+      "3/2"
+    ],
+    "claim": "MINIMUM"
+  },
+  {
+    "id": "wrong-branch",
+    "h": [
+      1,
+      1,
+      "3/2"
+    ],
+    "claim": "MINIMUM"
+  },
+  {
+    "id": "first-critical",
+    "h": [
+      0,
+      0,
+      1
+    ],
+    "claim": "NONSTRICT"
+  },
+  {
+    "id": "heldout-pass",
+    "train_source": "9/4",
+    "test_source": "123/32"
+  },
+  {
+    "id": "heldout-fail",
+    "train_source": "9/4",
+    "test_source": 3
+  }
+]

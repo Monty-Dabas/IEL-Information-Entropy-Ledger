@@ -1,0 +1,50 @@
+[
+  {
+    "claim_id": "ai-library",
+    "value": 2
+  },
+  {
+    "claim_id": "ai-library",
+    "value": 5
+  },
+  {
+    "claim_id": "ai-missing",
+    "value": 2
+  },
+  {
+    "claim_id": "grid-balance",
+    "value": 120
+  },
+  {
+    "claim_id": "grid-site",
+    "value": 50
+  },
+  {
+    "claim_id": "grid-completed",
+    "value": 50
+  },
+  {
+    "claim_id": "payment-total",
+    "value": 1000
+  },
+  {
+    "claim_id": "payment-total",
+    "value": 1100
+  },
+  {
+    "claim_id": "education-score",
+    "value": 80
+  },
+  {
+    "claim_id": "conflicting-meter",
+    "value": 120
+  },
+  {
+    "claim_id": "network-revision",
+    "value": 320
+  },
+  {
+    "claim_id": "climate-reading",
+    "value": "15/2"
+  }
+]

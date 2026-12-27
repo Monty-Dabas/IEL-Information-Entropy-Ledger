@@ -1,0 +1,66 @@
+{
+  "all_quantum_certified": false,
+  "cases": [
+    {
+      "certified": true,
+      "decision": "RECOVERED",
+      "id": "recover-two",
+      "kind": "rotation"
+    },
+    {
+      "certified": true,
+      "decision": "RECOVERED",
+      "id": "holdout",
+      "kind": "rotation"
+    },
+    {
+      "certified": false,
+      "decision": "UNDERDETERMINED",
+      "id": "one-probe",
+      "kind": "rotation"
+    },
+    {
+      "certified": false,
+      "decision": "OFF_MODEL",
+      "id": "dephasing",
+      "kind": "rotation"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "reflection",
+      "kind": "rotation"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "mixed-order",
+      "kind": "order"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "zero-axis",
+      "kind": "order"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "reverse-sign",
+      "kind": "order"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "bad-order",
+      "kind": "order"
+    }
+  ],
+  "head": "c6441028e69f6de7b302decb3bc390daeddc656452d87e5403723ef08dbded93",
+  "head_compared": true,
+  "state": {
+    "E": 18,
+    "I": 42,
+    "theta": 9
+  }
+}

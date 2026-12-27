@@ -1,0 +1,308 @@
+[
+  {
+    "id": "full",
+    "target": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "hidden",
+    "target": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ]
+  },
+  {
+    "id": "impossible",
+    "target": [
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "singular",
+    "target": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "redundant",
+    "target": [
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "change-of-generator",
+    "target": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "target_derivative": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "wrong-generator",
+    "target": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "target_derivative": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "id": "flat-square",
+    "targets": {
+      "lower": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "upper": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "left": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "curved-square",
+    "targets": {
+      "lower": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "upper": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "left": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "right": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "return-from-memory",
+    "first": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "second": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "zero-cut",
+    "first": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "second": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "zero-product-hidden",
+    "first": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "second": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "id": "circular"
+  },
+  {
+    "id": "hyperbolic"
+  },
+  {
+    "id": "nilpotent"
+  },
+  {
+    "id": "zero"
+  },
+  {
+    "id": "positive-return",
+    "charges": [
+      4
+    ]
+  },
+  {
+    "id": "zero-return",
+    "charges": [
+      0
+    ]
+  },
+  {
+    "id": "half-turn",
+    "charges": [
+      2
+    ]
+  },
+  {
+    "id": "negative-return",
+    "charges": [
+      -4
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {"id":"calibrated-units","source":[1,1],"target":[2,"1/2"]},
+  {"id":"actual-stretch","source":[1,1],"target":[2,"1/2"]},
+  {"id":"cancelling-strain","source":[1,2],"target":[1,2]},
+  {"id":"EMK-order","source":[1,0],"target":[-1,0]},
+  {"id":"unseen-flip","source":[1,2],"target":[1]},
+  {"id":"one-cut-two-labs","source":[1],"target":[1]},
+  {"id":"tilted-difference","source":[1,2],"target":[1]},
+  {"id":"closed-on-this-input","source":[3,3],"target":[3,3]},
+  {"id":"same-length-wrong-state","source":[1,0],"target":[0,1]},
+  {"id":"complementary-cut","source":[1,2],"target":[-1]},
+  {"id":"two-free-components","source":[1],"target":[1]},
+  {"id":"full-flip-check","source":[1,2],"target":[1,2]},
+  {"id":"one-joint-versus-two-local","source":[1],"target":[1]},
+  {"id":"fixed-detector","source":[1],"target":[1]},
+  {"id":"repeat-after-quarter-turn","source":[1,2],"target":[1,-2]}
+]

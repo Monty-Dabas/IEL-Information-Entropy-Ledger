@@ -1,0 +1,70 @@
+{
+  "schema": "covariant-iel/quantum-seam-1",
+  "cases": [
+    {
+      "id": "recover-two",
+      "kind": "rotation",
+      "probes": [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "holdout",
+      "kind": "rotation",
+      "probes": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "id": "one-probe",
+      "kind": "rotation",
+      "probes": [
+        "z"
+      ]
+    },
+    {
+      "id": "dephasing",
+      "kind": "rotation",
+      "probes": [
+        "x",
+        "z"
+      ]
+    },
+    {
+      "id": "reflection",
+      "kind": "rotation",
+      "probes": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "id": "mixed-order",
+      "kind": "order",
+      "a": "1/2",
+      "b": "1/2"
+    },
+    {
+      "id": "zero-axis",
+      "kind": "order",
+      "a": 0,
+      "b": "1/2"
+    },
+    {
+      "id": "reverse-sign",
+      "kind": "order",
+      "a": "-1/2",
+      "b": "1/2"
+    },
+    {
+      "id": "bad-order",
+      "kind": "order",
+      "a": "1/2",
+      "b": "1/2"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "cases": [
+    {
+      "id": "ai-library",
+      "question": "How many books may a student borrow?",
+      "readings": [
+        2
+      ],
+      "rows": [
+        [
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1
+      ],
+      "unit": "books"
+    },
+    {
+      "id": "ai-missing",
+      "question": "How many extra books may a student borrow?",
+      "readings": [
+        2
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        0,
+        1
+      ],
+      "unit": "books"
+    },
+    {
+      "id": "grid-balance",
+      "question": "What is total generation from both sites?",
+      "readings": [
+        120
+      ],
+      "rows": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1,
+        1
+      ],
+      "unit": "MW"
+    },
+    {
+      "id": "grid-site",
+      "question": "What is site B generation?",
+      "readings": [
+        120
+      ],
+      "rows": [
+        [
+          1,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        0,
+        1
+      ],
+      "unit": "MW"
+    },
+    {
+      "id": "grid-completed",
+      "question": "What is site B after a second meter reading?",
+      "readings": [
+        120,
+        70
+      ],
+      "rows": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        0,
+        1
+      ],
+      "unit": "MW"
+    },
+    {
+      "id": "payment-total",
+      "question": "What total do the two recorded line items imply?",
+      "readings": [
+        250,
+        750
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1,
+        1
+      ],
+      "unit": "INR"
+    },
+    {
+      "id": "education-score",
+      "question": "What is the sum of two recorded marks?",
+      "readings": [
+        35,
+        45
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1,
+        1
+      ],
+      "unit": "points"
+    },
+    {
+      "id": "conflicting-meter",
+      "question": "What is the meter reading?",
+      "readings": [
+        120,
+        121
+      ],
+      "rows": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1
+      ],
+      "unit": "MW"
+    },
+    {
+      "id": "network-revision",
+      "question": "What is the reduction in declared byte count?",
+      "readings": [
+        455,
+        135
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        1,
+        -1
+      ],
+      "unit": "bytes"
+    },
+    {
+      "id": "climate-reading",
+      "question": "What is the regional average of two sensor reports?",
+      "readings": [
+        7,
+        8
+      ],
+      "rows": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "source": "Synthetic operator-declared observation",
+      "target": [
+        "1/2",
+        "1/2"
+      ],
+      "unit": "index"
+    }
+  ],
+  "schema": "iel-application-gate/1"
+}

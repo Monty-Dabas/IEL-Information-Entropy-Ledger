@@ -1,0 +1,367 @@
+{
+  "all_seams_certified": false,
+  "cases": [
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "lambdaP-mu1",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "REFUTED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "lambdaV-mu1",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "lambdaS-mu1",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "zT-mu1",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "UNDEFINED",
+        "odd": "UNDEFINED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "UNDEFINED",
+      "evidence": "prediction",
+      "id": "zS-mu1",
+      "model": "tvsp",
+      "prefix": "UNDEFINED"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "lambdaT-mu1",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "lambdaP-mu2",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "lambdaV-mu2",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "lambdaS-mu2",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "zT-mu2",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "UNDEFINED",
+        "odd": "UNDEFINED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "UNDEFINED",
+      "evidence": "prediction",
+      "id": "zS-mu2",
+      "model": "tvsp",
+      "prefix": "UNDEFINED"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "lambdaT-mu2",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "odd",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "odd-lambdaS",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "odd",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "odd-lambdaV",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "mixed",
+      "model": "tvsp",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "UNDEFINED",
+        "odd": "UNDEFINED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "UNDEFINED",
+      "evidence": "prediction",
+      "id": "zero-mu",
+      "model": "tvsp",
+      "prefix": "UNDEFINED"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "REFUTED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "inverse-first",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "REFUTED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "inverse-second",
+      "model": "tvsp",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "nonlinear",
+      "model": "axis",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "affine",
+      "model": "axis",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "REFUTED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "square",
+      "model": "axis",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "normalized",
+      "decision": "PROVED",
+      "evidence": "prediction",
+      "id": "other-calibration",
+      "model": "axis",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "REFUTED",
+        "odd": "REFUTED"
+      },
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "prediction",
+      "id": "delayed-defect",
+      "model": "axis",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": true,
+      "claim": "odd",
+      "decision": "PROVED",
+      "evidence": "comparison",
+      "id": "provided-match",
+      "model": "axis",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": {
+        "normalized": "PROVED",
+        "odd": "PROVED"
+      },
+      "certified": false,
+      "claim": "odd",
+      "decision": "MISMATCH",
+      "evidence": "comparison",
+      "id": "provided-conflict",
+      "model": "axis",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": null,
+      "certified": false,
+      "claim": "normalized",
+      "decision": "PREFIX_ONLY",
+      "evidence": "samples",
+      "id": "finite-match",
+      "model": "samples",
+      "prefix": "PREFIX_ONLY"
+    },
+    {
+      "all_depth": null,
+      "certified": false,
+      "claim": "normalized",
+      "decision": "REFUTED",
+      "evidence": "samples",
+      "id": "finite-break",
+      "model": "samples",
+      "prefix": "REFUTED"
+    },
+    {
+      "all_depth": null,
+      "certified": false,
+      "claim": "normalized",
+      "decision": "UNDEFINED",
+      "evidence": "samples",
+      "id": "zero-slot",
+      "model": "samples",
+      "prefix": "UNDEFINED"
+    }
+  ],
+  "head": "c78552e0e73d55d3b39eae34eac6fce2bc97a0a918b3adf2fd579c53b4c31031",
+  "head_compared": true,
+  "state": {
+    "E": 56,
+    "I": 42,
+    "theta": 28
+  }
+}

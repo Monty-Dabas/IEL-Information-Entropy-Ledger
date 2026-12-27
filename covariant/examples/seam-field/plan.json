@@ -1,0 +1,254 @@
+{
+  "schema": "covariant-iel/seam-field-1",
+  "cases": [
+    {
+      "id": "flat",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "before",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "first-critical",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "unstable",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "second-critical",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "after",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "false-stability",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 1
+    },
+    {
+      "id": "stronger-stiffness",
+      "kind": "branch",
+      "w1": 1,
+      "w": 1,
+      "mu": 2
+    },
+    {
+      "id": "stationary",
+      "kind": "field",
+      "statistics": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mu": 1
+    },
+    {
+      "id": "nonstationary",
+      "kind": "field",
+      "statistics": [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mu": 1
+    },
+    {
+      "id": "information-loss",
+      "kind": "information",
+      "statistics": [
+        [
+          -3
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "groups": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "adverse": 4
+    },
+    {
+      "id": "full-emk",
+      "kind": "full",
+      "pairing": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "mu": 1
+    },
+    {
+      "id": "full-wrong-source",
+      "kind": "full",
+      "pairing": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "mu": 1
+    },
+    {
+      "id": "maxwell",
+      "kind": "abelian",
+      "weight": 1
+    },
+    {
+      "id": "nonconserved-current",
+      "kind": "abelian",
+      "weight": 1
+    }
+  ]
+}

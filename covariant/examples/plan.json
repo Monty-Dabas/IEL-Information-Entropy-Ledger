@@ -1,0 +1,46 @@
+{
+  "schema": "covariant-iel/1",
+  "frames": {
+    "lab": {"metric": [[1,0],[0,1]], "compass": [[0,-1],[1,0]], "cut": [[1,0],[0,1]]},
+    "units": {"metric": [["1/4",0],[0,4]], "compass": [[0,-4],["1/4",0]], "cut": [[1,0],[0,1]]},
+    "horizontal": {"metric": [[1,0],[0,1]], "compass": [[0,-1],[1,0]], "cut": [[1,0]]},
+    "fixed": {"metric": [[1,0],[0,1]], "compass": [[0,-1],[1,0]], "cut": [[1,0]]},
+    "repeated": {"metric": [[1,0],[0,1]], "compass": [[0,-1],[1,0]], "cut": [[1,0],[0,-1]]},
+    "diagonal": {"metric": [[1,0],[0,1]], "compass": [[0,-1],[1,0]], "cut": [[1,-1]]}
+  },
+  "edges": {
+    "units": {"from":"lab","to":"units","map":[[2,0],[0,"1/2"]],"parity":1},
+    "stretch": {"from":"lab","to":"lab","map":[[2,0],[0,"1/2"]],"parity":1},
+    "undo": {"from":"lab","to":"lab","map":[["1/2",0],[0,2]],"parity":1},
+    "R": {"from":"lab","to":"lab","map":[[0,-1],[1,0]],"parity":1},
+    "K": {"from":"lab","to":"lab","map":[[0,1],[1,0]],"parity":-1},
+    "read": {"from":"lab","to":"horizontal","map":[[1,0],[0,1]],"parity":1},
+    "reflect": {"from":"lab","to":"horizontal","map":[[1,0],[0,-1]],"parity":-1},
+    "swap": {"from":"lab","to":"horizontal","map":[[0,1],[1,0]],"parity":-1},
+    "flip": {"from":"horizontal","to":"horizontal","map":[[1,0],[0,-1]],"parity":-1},
+    "fixed-flip": {"from":"fixed","to":"fixed","map":[[1,0],[0,-1]],"parity":-1},
+    "observe-twice": {"from":"lab","to":"repeated","map":[[1,0],[0,1]],"parity":1},
+    "flipped-twice": {"from":"lab","to":"repeated","map":[[1,0],[0,-1]],"parity":-1},
+    "quarter": {"from":"horizontal","to":"horizontal","map":[[0,-1],[1,0]],"parity":1},
+    "diagonal": {"from":"lab","to":"diagonal","map":[[1,0],[0,1]],"parity":1},
+    "diagonal-swap": {"from":"lab","to":"diagonal","map":[[0,1],[1,0]],"parity":-1}
+  },
+  "probes": ["quarter","fixed-flip"],
+  "cases": [
+    {"id":"calibrated-units","start":"lab","left":["units"],"right":["R","R","R","R","units"]},
+    {"id":"actual-stretch","start":"lab","left":["stretch"],"right":["stretch"]},
+    {"id":"cancelling-strain","start":"lab","left":["stretch","undo"],"right":[]},
+    {"id":"EMK-order","start":"lab","left":["K","R"],"right":["R","K"]},
+    {"id":"unseen-flip","start":"lab","left":["read"],"right":["reflect"]},
+    {"id":"one-cut-two-labs","start":"horizontal","left":[],"right":["flip"]},
+    {"id":"tilted-difference","start":"lab","left":["read"],"right":["swap"]},
+    {"id":"closed-on-this-input","start":"lab","left":[],"right":["K"]},
+    {"id":"same-length-wrong-state","start":"lab","left":[],"right":[]},
+    {"id":"complementary-cut","start":"lab","left":["diagonal"],"right":["diagonal-swap"]},
+    {"id":"two-free-components","start":"horizontal","left":[],"right":["quarter"]},
+    {"id":"full-flip-check","start":"lab","left":[],"right":["K","R"]},
+    {"id":"one-joint-versus-two-local","start":"horizontal","left":[],"right":[]},
+    {"id":"fixed-detector","start":"fixed","left":[],"right":["fixed-flip"]},
+    {"id":"repeat-after-quarter-turn","start":"lab","left":["observe-twice"],"right":["flipped-twice"]}
+  ]
+}

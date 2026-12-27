@@ -1,0 +1,514 @@
+{
+  "schema": "covariant-iel/gel-1",
+  "cases": [
+    {
+      "id": "full",
+      "kind": "recovery",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidden",
+      "kind": "recovery",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impossible",
+      "kind": "recovery",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "singular",
+      "kind": "recovery",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "redundant",
+      "kind": "recovery",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "change-of-generator",
+      "kind": "jet",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "source_derivative": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lower_generator": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "upper_generator": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "wrong-generator",
+      "kind": "jet",
+      "dimension": 2,
+      "edge": {
+        "source": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "baseline": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "source_derivative": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "lower_generator": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "upper_generator": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "flat-square",
+      "kind": "square",
+      "dimension": 2,
+      "edges": {
+        "lower": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "upper": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "left": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "right": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "curved-square",
+      "kind": "square",
+      "dimension": 2,
+      "edges": {
+        "lower": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "upper": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "left": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "right": {
+          "source": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "baseline": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "return-from-memory",
+      "kind": "cut",
+      "dimension": 2,
+      "visible": 1
+    },
+    {
+      "id": "zero-cut",
+      "kind": "cut",
+      "dimension": 2,
+      "visible": 1
+    },
+    {
+      "id": "zero-product-hidden",
+      "kind": "cut",
+      "dimension": 2,
+      "visible": 1
+    },
+    {
+      "id": "circular",
+      "kind": "euler",
+      "a": 2,
+      "b": 1,
+      "step": "1/2",
+      "order": 18
+    },
+    {
+      "id": "hyperbolic",
+      "kind": "euler",
+      "a": 1,
+      "b": 2,
+      "step": "1/2",
+      "order": 18
+    },
+    {
+      "id": "nilpotent",
+      "kind": "euler",
+      "a": 1,
+      "b": 1,
+      "step": "1/2",
+      "order": 18
+    },
+    {
+      "id": "zero",
+      "kind": "euler",
+      "a": 0,
+      "b": 0,
+      "step": "1/2",
+      "order": 18
+    },
+    {
+      "id": "positive-return",
+      "kind": "completion",
+      "order": 16
+    },
+    {
+      "id": "zero-return",
+      "kind": "completion",
+      "order": 16
+    },
+    {
+      "id": "half-turn",
+      "kind": "completion",
+      "order": 16
+    },
+    {
+      "id": "negative-return",
+      "kind": "completion",
+      "order": 16
+    }
+  ]
+}

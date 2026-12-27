@@ -1,0 +1,231 @@
+[
+  {
+    "id": "flat",
+    "z": 0,
+    "claimed_index": 0
+  },
+  {
+    "id": "before",
+    "z": "1/2",
+    "claimed_index": 0
+  },
+  {
+    "id": "first-critical",
+    "z": 1,
+    "claimed_index": 0
+  },
+  {
+    "id": "unstable",
+    "z": "3/2",
+    "claimed_index": 1
+  },
+  {
+    "id": "second-critical",
+    "z": 2,
+    "claimed_index": 0
+  },
+  {
+    "id": "after",
+    "z": 3,
+    "claimed_index": 0
+  },
+  {
+    "id": "false-stability",
+    "z": "3/2",
+    "claimed_index": 0
+  },
+  {
+    "id": "stronger-stiffness",
+    "z": "3/2",
+    "claimed_index": 0
+  },
+  {
+    "id": "stationary",
+    "h": [
+      0,
+      0,
+      "3/2"
+    ],
+    "source": [
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "id": "nonstationary",
+    "h": [
+      0,
+      0,
+      "3/2"
+    ],
+    "source": [
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "information-loss"
+  },
+  {
+    "id": "full-emk",
+    "connection": [
+      [
+        [
+          0,
+          "-1/2"
+        ],
+        [
+          "1/2",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "2/3"
+        ],
+        [
+          "2/3",
+          0
+        ]
+      ],
+      [
+        [
+          "-3/4",
+          0
+        ],
+        [
+          0,
+          "3/4"
+        ]
+      ]
+    ],
+    "source": [
+      [
+        [
+          0,
+          "107/72"
+        ],
+        [
+          "-107/72",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          "-11/6",
+          0
+        ],
+        [
+          0,
+          "11/6"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "full-wrong-source",
+    "connection": [
+      [
+        [
+          0,
+          "-1/2"
+        ],
+        [
+          "1/2",
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          "2/3"
+        ],
+        [
+          "2/3",
+          0
+        ]
+      ],
+      [
+        [
+          "-3/4",
+          0
+        ],
+        [
+          0,
+          "3/4"
+        ]
+      ]
+    ],
+    "source": [
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "maxwell",
+    "connection": [
+      1,
+      1,
+      1
+    ],
+    "current": [
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "id": "nonconserved-current",
+    "connection": [
+      1,
+      1,
+      1
+    ],
+    "current": [
+      3,
+      3,
+      2
+    ]
+  }
+]

@@ -1,0 +1,108 @@
+{
+  "all_action_certified": false,
+  "cases": [
+    {
+      "certified": true,
+      "decision": "ADDITIVE_AT_PAIR",
+      "id": "quadratic",
+      "kind": "additivity"
+    },
+    {
+      "certified": true,
+      "decision": "LEDGER_COMPATIBLE",
+      "id": "quadratic-recognition",
+      "kind": "ledger"
+    },
+    {
+      "certified": false,
+      "decision": "NONADDITIVE",
+      "id": "quartic",
+      "kind": "additivity"
+    },
+    {
+      "certified": false,
+      "decision": "LEDGER_VIOLATION",
+      "id": "quartic-recognition",
+      "kind": "ledger"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "old-threshold",
+      "kind": "radial"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "shifted-threshold",
+      "kind": "radial"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "stronger-negative-mode",
+      "kind": "radial"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "false-index",
+      "kind": "radial"
+    },
+    {
+      "certified": true,
+      "decision": "NONUNIQUE",
+      "id": "finite-calibration-blindness",
+      "kind": "blind"
+    },
+    {
+      "certified": true,
+      "decision": "SADDLE",
+      "id": "symmetric",
+      "kind": "bifurcation"
+    },
+    {
+      "certified": true,
+      "decision": "MINIMUM",
+      "id": "positive",
+      "kind": "bifurcation"
+    },
+    {
+      "certified": true,
+      "decision": "MINIMUM",
+      "id": "negative",
+      "kind": "bifurcation"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "wrong-branch",
+      "kind": "bifurcation"
+    },
+    {
+      "certified": true,
+      "decision": "NONSTRICT",
+      "id": "first-critical",
+      "kind": "bifurcation"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "heldout-pass",
+      "kind": "calibrate"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "heldout-fail",
+      "kind": "calibrate"
+    }
+  ],
+  "head": "e6ad6f4e85db3cf227ab057b3324cfe20c92b44491297b53a1642f6a357968d7",
+  "head_compared": true,
+  "state": {
+    "E": 32,
+    "I": 42,
+    "theta": 16
+  }
+}
