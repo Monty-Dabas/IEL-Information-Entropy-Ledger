@@ -6,6 +6,8 @@ from iel1_core import State, Transition, apply, canonical_json, commit_entry, sh
 from iel1_storage_v2 import LEDGER_FILE, STATE_FILE, append_transition, init_ledger
 
 from .model import compile_plan, evaluate, fields, require
+from .seam import SCHEMA, compile_seams, evaluate_seam
+from .gel import SCHEMA as GEL_SCHEMA, compile_gel, evaluate_gel
 
 
 def _reject(value):
@@ -27,16 +29,19 @@ def read(path):
 
 
 def transitions(plan, observations):
-    cases = compile_plan(plan)
+    require(type(plan) is dict, "expected plan object")
+    seam = plan.get("schema") == SCHEMA
+    gel = plan.get("schema") == GEL_SCHEMA
+    cases = compile_gel(plan) if gel else (compile_seams(plan) if seam else compile_plan(plan))
+    derive = evaluate_gel if gel else (evaluate_seam if seam else evaluate)
     digest = sha256_str(canonical_json(plan))
     require(type(observations) is list and len(observations) == len(cases),
             "wrong number of observations")
     for (key, case), obs in zip(cases.items(), observations, strict=True):
-        fields(obs, "id source target")
-        require(obs["id"] == key, "case order mismatch")
-        report = evaluate(case, obs)
+        require(type(obs) is dict and obs.get("id") == key, "case order mismatch")
+        report = derive(case, obs)
         # This convention counts one comparison. The effect has no physical units.
-        yield Transition({"type": "covariant-iel/1", "plan_sha256": digest,
+        yield Transition({"type": plan["schema"], "plan_sha256": digest,
                           "observation": obs, "report": report}, 1)
 
 
@@ -74,6 +79,18 @@ def replay(folder, plan, head=None):
         require(canonical_json(rec) == canonical_json(expected), f"event {i} fails typed replay")
         previous = entry.commit_hash
         r = tau.payload["report"]
+        if plan["schema"] == GEL_SCHEMA:
+            results.append({"id": data[i-1]["id"], "kind": r["kind"],
+                            "decision":r["decision"],"certified":r["certified"]})
+            continue
+        if plan["schema"] == SCHEMA:
+            results.append({"id": data[i-1]["id"], "model": r["model"],
+                            "evidence": r.get("evidence", "samples"), "claim": r["claim"],
+                            "decision": r["decision"], "certified": r["certified"],
+                            "all_depth": ({k: r["all_depth"][k] for k in ("normalized", "odd")}
+                                          if r["all_depth"] else None),
+                            "prefix": (r.get("observed_prefix") or r["prefix"])[r["claim"]]})
+            continue
         probes = r["curvature"]["probes"]
         results.append({"id": data[i-1]["id"], "left": r["left"]["relation"]["verdict"],
                         "right": r["right"]["relation"]["verdict"],
@@ -92,5 +109,6 @@ def replay(folder, plan, head=None):
             "incorrect state snapshot")
     if head is not None:
         require(previous == head, "external head mismatch")
+    flag = {GEL_SCHEMA:"all_gel_certified", SCHEMA:"all_seams_certified"}.get(plan["schema"],"all_joint_certified")
     return {"state": state.to_dict(), "head": previous, "head_compared": head is not None,
-            "cases": results, "all_joint_certified": all(x["certified"] for x in results)}
+            "cases": results, flag: all(x["certified"] for x in results)}

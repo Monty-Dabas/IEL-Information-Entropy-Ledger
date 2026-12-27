@@ -6,6 +6,16 @@ The verifier finds the first distinguishing experiment in the first setup and a 
 
 [Mathematical derivation and proofs T1–T10](THEOREM.md) · [Plan](examples/plan.json) · [Readings](examples/readings.json) · [Expected results](examples/certificate.json) · [Direct controls](test_covariant.py)
 
+## Generalized Euler and Lambda seam dynamics
+
+[GEL-1–7 proofs and source recovery](GEL_THEOREM.md) · [Scalar crossing classification and TVSP counterexamples](SEAM_THEOREM.md) · [Exact GEL certificates](examples/gel/certificate.json) · [Exact seam certificates](examples/seams/certificate.json). Recover full seam operators from paired probe responses, distinguish incomplete or inconsistent evidence, derive the generator transformation, compute finite mixed curvature, and retain winding after visible phase return. A full-rank response frame is required for unique generic seam recovery.
+
+```sh
+python3.12 -B -m covariant check-gel
+python3.12 -B -m covariant check-seams
+python3.12 -B -m unittest covariant.test_gel covariant.test_seam -v
+```
+
 ## Run from the repository root
 
 Use Python 3.12 with the standard library. The following commands rebuild the 15-event journal in a temporary directory, inspect a single case and exercise the theorem controls.
