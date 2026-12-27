@@ -25,6 +25,15 @@ python3.12 -B -m covariant check-quantum-seam
 python3.12 -B -m unittest covariant.test_quantum_seam -v
 ```
 
+## Seam field equation
+
+[Full EMK curvature action, information pairing, spectral seam integer and physical specializations](SEAM_FIELD.md). The exact twelve-coordinate Hessian carries a single unstable mode between two thresholds in the unit-stiffness branch.
+
+```sh
+python3.12 -B -m covariant check-field
+python3.12 -B -m unittest covariant.test_seam_field -v
+```
+
 ## Run from the repository root
 
 Use Python 3.12 with the standard library. The following commands rebuild the 15-event journal in a temporary directory, inspect a single case and exercise the theorem controls.

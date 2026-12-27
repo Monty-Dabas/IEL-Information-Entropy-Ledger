@@ -12,6 +12,7 @@ from .model import compile_plan, evaluate, require
 from .seam import compile_seams, evaluate_seam
 from .gel import compile_gel, evaluate_gel
 from .quantum_seam import compile_quantum, evaluate_quantum
+from .seam_field import compile_field, evaluate_field
 
 HERE = Path(__file__).parent / "examples"
 
@@ -33,6 +34,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="operation", required=True)
     sub.add_parser("check", help="reproduce the published synthetic certificate")
+    sub.add_parser("check-field", help="rebuild seam field certificate")
+    sub.add_parser("field", help="inspect seam field case").add_argument("label")
     sub.add_parser("check-quantum-seam", help="rebuild quantum seam certificate")
     sub.add_parser("quantum-seam", help="inspect one quantum seam case").add_argument("label")
     sub.add_parser("check-gel", help="rebuild the GEL certificate")
@@ -56,6 +59,15 @@ def main():
             result = check()
         elif args.operation == "check-seams":
             result = check(HERE / "seams")
+        elif args.operation == "check-field":
+            result = check(HERE / "seam-field")
+        elif args.operation == "field":
+            examples = HERE / "seam-field"
+            check(examples)
+            cases = compile_field(read(examples / "plan.json"))
+            require(args.label in cases,"unknown field case")
+            observation = next(x for x in read(examples / "readings.json") if x["id"] == args.label)
+            result = {"observation":observation,"report":evaluate_field(cases[args.label],observation)}
         elif args.operation == "check-quantum-seam":
             result = check(HERE / "quantum-seam")
         elif args.operation == "quantum-seam":

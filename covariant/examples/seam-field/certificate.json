@@ -1,0 +1,102 @@
+{
+  "all_field_certified": false,
+  "cases": [
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "flat",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "before",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "first-critical",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "unstable",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "second-critical",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "after",
+      "kind": "branch"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "false-stability",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "stronger-stiffness",
+      "kind": "branch"
+    },
+    {
+      "certified": true,
+      "decision": "STATIONARY",
+      "id": "stationary",
+      "kind": "field"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "nonstationary",
+      "kind": "field"
+    },
+    {
+      "certified": true,
+      "decision": "PROVED",
+      "id": "information-loss",
+      "kind": "information"
+    },
+    {
+      "certified": true,
+      "decision": "STATIONARY",
+      "id": "full-emk",
+      "kind": "full"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "full-wrong-source",
+      "kind": "full"
+    },
+    {
+      "certified": true,
+      "decision": "COMPATIBLE",
+      "id": "maxwell",
+      "kind": "abelian"
+    },
+    {
+      "certified": false,
+      "decision": "MISMATCH",
+      "id": "nonconserved-current",
+      "kind": "abelian"
+    }
+  ],
+  "head": "241c1a9b697bbdb06e09801647b06533ecdfa2f085ea4e11a61981d4df20274f",
+  "head_compared": true,
+  "state": {
+    "E": 30,
+    "I": 42,
+    "theta": 15
+  }
+}
