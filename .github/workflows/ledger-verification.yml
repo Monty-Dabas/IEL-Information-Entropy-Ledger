@@ -51,3 +51,8 @@ jobs:
           python iel1_cli_v2.py commit-effect --dir "$ledger" --effect 123 --note "CI effect"
           python iel1_cli_v2.py commit-file --dir "$ledger" --file sample_evidence.txt --note "CI file proof"
           python iel1_cli_v2.py verify --dir "$ledger" --strict-files
+      - name: Replay native recognition prerequisites and causal receipts
+        run: |
+          python3.12 -B -m unittest covariant.test_causal_receipt -v
+          python3.12 -B -m covariant.causal_receipt > /tmp/causal-receipt.json
+          diff -u covariant/examples/causal_receipt.json /tmp/causal-receipt.json
