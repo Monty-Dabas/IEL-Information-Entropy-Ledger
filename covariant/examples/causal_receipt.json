@@ -1,0 +1,347 @@
+[
+  {
+    "head": "54b40523811f4842d2ffed59dcb18f24779e9150d3d5c5de85990742a6db6bde",
+    "record": {
+      "entry": {
+        "commit_hash": "54b40523811f4842d2ffed59dcb18f24779e9150d3d5c5de85990742a6db6bde",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "ca18b69918675b35daf3af9d1e8d1464722d600f96532ea89582267e41f86934",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "contract_sha256": "54a5a3c779ee967e5f21ae1b09433a5fabab8b819dd6ed2cc06e6da3588d3b0d",
+          "decision": "COMPLETE_LOGICAL_PROOF",
+          "logical_count": 9,
+          "required_count": 9,
+          "sequence": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "step_status": [
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED"
+          ],
+          "type": "iel-recognition-causal/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "142e880fe5dda652eb93de98000cc05441dddd9e6fff614c0236183d525fe162",
+    "record": {
+      "entry": {
+        "commit_hash": "142e880fe5dda652eb93de98000cc05441dddd9e6fff614c0236183d525fe162",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "1ad982b18ddb31e905b61eedaaf33e8dd48fb3e2ff3a713ecbb87ca8c55ed531",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "contract_sha256": "54a5a3c779ee967e5f21ae1b09433a5fabab8b819dd6ed2cc06e6da3588d3b0d",
+          "decision": "COMPLETE_LOGICAL_PROOF",
+          "logical_count": 9,
+          "required_count": 9,
+          "sequence": [
+            [
+              3,
+              4
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "step_status": [
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED"
+          ],
+          "type": "iel-recognition-causal/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "404014cfce954c2456a2183e6d4d801c0586bb12136599c8dd26befd841fa334",
+    "record": {
+      "entry": {
+        "commit_hash": "404014cfce954c2456a2183e6d4d801c0586bb12136599c8dd26befd841fa334",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "97053def43c57d5c27f73c436361f48b663dd4a3d5295e76d9b9de14a17b3f76",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "contract_sha256": "54a5a3c779ee967e5f21ae1b09433a5fabab8b819dd6ed2cc06e6da3588d3b0d",
+          "decision": "REJECT_HISTORY",
+          "logical_count": 1,
+          "required_count": 9,
+          "sequence": [
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "step_status": [
+            "SUPPORTED",
+            "MISSING_SUPPORT"
+          ],
+          "type": "iel-recognition-causal/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "f527fb06df5043604d646f9b4b04fdc2d5b2b49675aed0e97f5259b3a4f868d2",
+    "record": {
+      "entry": {
+        "commit_hash": "f527fb06df5043604d646f9b4b04fdc2d5b2b49675aed0e97f5259b3a4f868d2",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "acd957fcf66d3d4b332b9ea6a559de7238ae0c5eafb0cf58d8b0acb3d5719cf0",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "contract_sha256": "54a5a3c779ee967e5f21ae1b09433a5fabab8b819dd6ed2cc06e6da3588d3b0d",
+          "decision": "INCOMPLETE_PROOF",
+          "logical_count": 7,
+          "required_count": 9,
+          "sequence": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "step_status": [
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED"
+          ],
+          "type": "iel-recognition-causal/1"
+        }
+      }
+    }
+  },
+  {
+    "head": "bb4bc88d423525fc98c1c6626c2dac8b4af00ba8692c26a06cb2e1f6cc93d9e9",
+    "record": {
+      "entry": {
+        "commit_hash": "bb4bc88d423525fc98c1c6626c2dac8b4af00ba8692c26a06cb2e1f6cc93d9e9",
+        "index": 1,
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state_hash": "3bdcdf3a8817c80158bb7ed570129d2fa37dd67720e4dd7328581111cba9add9",
+        "tau_hash": "0cda910426f45531b6d56484e4e460defd4292b63c0715b69d6ff34900785301",
+        "theta": 1
+      },
+      "state_after": {
+        "E": 2,
+        "I": 42,
+        "theta": 1
+      },
+      "tau": {
+        "effect_units": 1,
+        "payload": {
+          "contract_sha256": "54a5a3c779ee967e5f21ae1b09433a5fabab8b819dd6ed2cc06e6da3588d3b0d",
+          "decision": "REJECT_HISTORY",
+          "logical_count": 9,
+          "required_count": 9,
+          "sequence": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "step_status": [
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "SUPPORTED",
+            "DUPLICATE",
+            "SUPPORTED"
+          ],
+          "type": "iel-recognition-causal/1"
+        }
+      }
+    }
+  }
+]
