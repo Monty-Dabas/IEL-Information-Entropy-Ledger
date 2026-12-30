@@ -1,5 +1,7 @@
 # IEL-1: Don't Trust the Ledger. Replay It.
 
+**30 December archival update — [Zenodo cross-repository source supplement](https://doi.org/10.5281/zenodo.25800958).** Preserves the exact changed files from merged PR #6 for adaptive evidence and return-memory gates, at its pinned head, alongside the other recognition developments. Prior evidence and scope remain unchanged.
+
 **Trust you can check.** Imagine AI answers, financial records and public-service results arriving with an explanation you can replay. The [Covariant IEL application gate](covariant/APPLICATION_GATE.md) checks a declared numeric claim, asks for missing evidence, rejects contradictions and records each outcome. [Run twelve examples](covariant/APPLICATION_GATE.md#try-it).
 
 <!-- latest-research-navigation:start -->
