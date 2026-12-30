@@ -1,0 +1,36 @@
+{
+  "asset": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "balances": {
+    "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": "25000000000000000000",
+    "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": "63000000000000000000"
+  },
+  "certificates": [
+    {
+      "iel_commit": "3b86185b72dab2d5695f774d4b3b1c7125ca07075762645769c4e8abb68e9464",
+      "index": 1,
+      "settlement_head": "0x01763b52038dc36fb237ddcd7e977c72d24d2c562c685dfff79a2f7535369a0a"
+    },
+    {
+      "iel_commit": "bc871c106a582ee8b9889adc8c3ed221aa08d63389cd5a5bdefcb3031313e417",
+      "index": 2,
+      "settlement_head": "0x51617c114321198eca2bbdde70d9ee27cd935f9ec303cb2ee1fc9f04c063e330"
+    },
+    {
+      "iel_commit": "082943845d5ecd4c0a11a234e9120613a2de4e90fab6668f053daec7b50a283a",
+      "index": 3,
+      "settlement_head": "0x4806a99a29c406438c5ec3c23673dd84e9d34b5ec12e97b02aa4057057117c52"
+    }
+  ],
+  "chainId": 31337,
+  "checkpoint_authenticated": false,
+  "claims": "88000000000000000000",
+  "head": "0x4806a99a29c406438c5ec3c23673dd84e9d34b5ec12e97b02aa4057057117c52",
+  "iel_head": "082943845d5ecd4c0a11a234e9120613a2de4e90fab6668f053daec7b50a283a",
+  "mode": "local-hardhat-synthetic",
+  "settlement": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+  "state": {
+    "E": 19546864148,
+    "I": 1,
+    "theta": 3
+  }
+}
