@@ -3,6 +3,9 @@
 **Trust you can check.** Imagine AI answers, financial records and public-service results arriving with an explanation you can replay. The [Covariant IEL application gate](covariant/APPLICATION_GATE.md) checks a declared numeric claim, asks for missing evidence, rejects contradictions and records each outcome. [Run twelve examples](covariant/APPLICATION_GATE.md#try-it).
 
 <!-- latest-research-navigation:start -->
+
+**[30 December — adaptive evidence and return-memory gate](covariant/DEC30_APPLICATION_UPGRADES.md).** Existing typed decisions stay frozen. Given an operator-owned candidate bank, the exact planner identifies a minimum next observation set (127/127 synthetic matches to conventional exhaustive enumeration), or a blind witness when completion is impossible. Grid-site selects one additional reading; the old gate still controls release. The P3/P10 finite memory and two-moment diagnostics distinguish hidden response from faithful transfer. Joint-probe reduction count 21 vs 112; aggregate 1,225 vs 948 (no general speed advantage). [Exact certificate](covariant/examples/applications/adaptive_certificate.json) · [Cross-repository adoption audit](covariant/DEC30_APPLICATION_UPGRADES.md). No external field or production AI gain claimed.
+
 **[Causal recognition receipts — OCT/SRC](covariant/CAUSAL_RECEIPT.md)** Rebuild alternative prerequisites from a declared finite relation; reject unsupported proof orders even when their endpoint or simple precedence looks valid. The native five-role witness has 38,304 valid orders. Two complete orders retain identical IEL state but distinct commitments. `python -B -m covariant.causal_receipt`. Logical proof, not physical timing or action authorization.
 
 <!-- application-interpretation:start -->
