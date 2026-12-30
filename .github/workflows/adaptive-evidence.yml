@@ -1,0 +1,26 @@
+name: Adaptive evidence and return-memory replay
+on:
+  pull_request:
+    paths:
+      - 'covariant/**'
+      - 'iel1_core.py'
+      - '.github/workflows/adaptive-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B -m unittest covariant.test_application_gate covariant.test_adaptive_evidence covariant.test_return_memory
+          python -OB -m unittest covariant.test_application_gate covariant.test_adaptive_evidence covariant.test_return_memory
+          python -B -m covariant.test_adaptive_evidence > /tmp/adaptive-normal.json
+          python -OB -m covariant.test_adaptive_evidence > /tmp/adaptive-optimized.json
+          cmp /tmp/adaptive-normal.json /tmp/adaptive-optimized.json
+          cmp /tmp/adaptive-normal.json covariant/examples/applications/adaptive_certificate.json

@@ -1,0 +1,1189 @@
+{
+  "ai_plan": {
+    "case_id": "ai-missing",
+    "catalog_sha256": "8e8ed197a0fbb01c9f18204a4b3bf97f5dbc2d1254b35338e61b002e1f419bbd",
+    "minimum_count": 1,
+    "reductions": 10,
+    "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+    "release_authorized": false,
+    "residual_rank": 1,
+    "schema": "iel-adaptive-evidence/1",
+    "selected": [
+      "probe-1"
+    ],
+    "status": "ACQUIRE_EVIDENCE"
+  },
+  "frozen_receipts": 12,
+  "grid_before_after": [
+    "REQUEST_EVIDENCE",
+    "RELEASE_TYPED_VALUE",
+    "REJECT_VALUE",
+    "RECHECK_SOURCE"
+  ],
+  "grid_plan": {
+    "case_id": "grid-site",
+    "catalog_sha256": "79edd8fff05001e05fbc89e42ec9b14a17b077a06ec2486b5bceb58c5a93a206",
+    "minimum_count": 1,
+    "reductions": 10,
+    "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+    "release_authorized": false,
+    "residual_rank": 1,
+    "schema": "iel-adaptive-evidence/1",
+    "selected": [
+      "probe-1"
+    ],
+    "status": "ACQUIRE_EVIDENCE"
+  },
+  "matched_cases": 127,
+  "records": [
+    {
+      "adaptive_reductions": 20,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "restricted",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 21,
+      "defect": 2,
+      "exhaustive_reductions": 112,
+      "id": "joint",
+      "minimum": [
+        8,
+        9
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "blind",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "zero",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "fractional",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "duplicate",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 13,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "linear-combination",
+      "minimum": [
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-0",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-1",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-2",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-3",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-4",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 13,
+      "defect": 2,
+      "exhaustive_reductions": 12,
+      "id": "seed-5",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-6",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-7",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-8",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 8,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-9",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-10",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-11",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 14,
+      "defect": 2,
+      "exhaustive_reductions": 14,
+      "id": "seed-12",
+      "minimum": [
+        0,
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 8,
+      "id": "seed-13",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 18,
+      "defect": 3,
+      "exhaustive_reductions": 26,
+      "id": "seed-14",
+      "minimum": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-15",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-16",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-17",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 36,
+      "defect": 1,
+      "exhaustive_reductions": 24,
+      "id": "seed-18",
+      "minimum": [
+        0,
+        5
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 4,
+      "id": "seed-19",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 13,
+      "defect": 2,
+      "exhaustive_reductions": 12,
+      "id": "seed-20",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 20,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "seed-21",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-22",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 65,
+      "defect": 1,
+      "exhaustive_reductions": 40,
+      "id": "seed-23",
+      "minimum": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-24",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-25",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-26",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-27",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-28",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-29",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 8,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-30",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "seed-31",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-32",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 25,
+      "defect": 1,
+      "exhaustive_reductions": 14,
+      "id": "seed-33",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-34",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-35",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-36",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-37",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-38",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 10,
+      "defect": 1,
+      "exhaustive_reductions": 6,
+      "id": "seed-39",
+      "minimum": [
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 2,
+      "id": "seed-40",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 26,
+      "defect": 1,
+      "exhaustive_reductions": 14,
+      "id": "seed-41",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-42",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-43",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-44",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-45",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 8,
+      "defect": 2,
+      "exhaustive_reductions": 8,
+      "id": "seed-46",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-47",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-48",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-49",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-50",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-51",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-52",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-53",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-54",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 53,
+      "defect": 1,
+      "exhaustive_reductions": 34,
+      "id": "seed-55",
+      "minimum": [
+        2,
+        3
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-56",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-57",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 14,
+      "defect": 2,
+      "exhaustive_reductions": 12,
+      "id": "seed-58",
+      "minimum": [
+        0,
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-59",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 16,
+      "id": "seed-60",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-61",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-62",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 4,
+      "id": "seed-63",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 18,
+      "defect": 1,
+      "exhaustive_reductions": 14,
+      "id": "seed-64",
+      "minimum": [
+        5
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-65",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-66",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 15,
+      "defect": 2,
+      "exhaustive_reductions": 16,
+      "id": "seed-67",
+      "minimum": [
+        0,
+        3
+      ]
+    },
+    {
+      "adaptive_reductions": 13,
+      "defect": 2,
+      "exhaustive_reductions": 16,
+      "id": "seed-68",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-69",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-70",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-71",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-72",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-73",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-74",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-75",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-76",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 16,
+      "id": "seed-77",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 3,
+      "exhaustive_reductions": 8,
+      "id": "seed-78",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 4,
+      "id": "seed-79",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-80",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-81",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-82",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-83",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-84",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-85",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-86",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-87",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-88",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-89",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-90",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 14,
+      "defect": 2,
+      "exhaustive_reductions": 18,
+      "id": "seed-91",
+      "minimum": [
+        1,
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 2,
+      "id": "seed-92",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 8,
+      "defect": 2,
+      "exhaustive_reductions": 8,
+      "id": "seed-93",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 22,
+      "defect": 1,
+      "exhaustive_reductions": 12,
+      "id": "seed-94",
+      "minimum": [
+        0,
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 72,
+      "defect": 1,
+      "exhaustive_reductions": 44,
+      "id": "seed-95",
+      "minimum": [
+        4,
+        5
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-96",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 17,
+      "defect": 3,
+      "exhaustive_reductions": 34,
+      "id": "seed-97",
+      "minimum": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "adaptive_reductions": 10,
+      "defect": 1,
+      "exhaustive_reductions": 6,
+      "id": "seed-98",
+      "minimum": [
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 64,
+      "id": "seed-99",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-100",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 13,
+      "defect": 2,
+      "exhaustive_reductions": 8,
+      "id": "seed-101",
+      "minimum": [
+        0,
+        1
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-102",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-103",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 4,
+      "id": "seed-104",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 12,
+      "defect": 1,
+      "exhaustive_reductions": 10,
+      "id": "seed-105",
+      "minimum": [
+        3
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-106",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-107",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 2,
+      "exhaustive_reductions": 4,
+      "id": "seed-108",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 9,
+      "defect": 1,
+      "exhaustive_reductions": 4,
+      "id": "seed-109",
+      "minimum": [
+        0
+      ]
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-110",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 1,
+      "exhaustive_reductions": 8,
+      "id": "seed-111",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 8,
+      "defect": 2,
+      "exhaustive_reductions": 16,
+      "id": "seed-112",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 10,
+      "defect": 3,
+      "exhaustive_reductions": 8,
+      "id": "seed-113",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-114",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-115",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-116",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-117",
+      "minimum": []
+    },
+    {
+      "adaptive_reductions": 6,
+      "defect": 3,
+      "exhaustive_reductions": 2,
+      "id": "seed-118",
+      "minimum": null
+    },
+    {
+      "adaptive_reductions": 5,
+      "defect": 0,
+      "exhaustive_reductions": 2,
+      "id": "seed-119",
+      "minimum": []
+    }
+  ],
+  "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+  "registry_statuses": [
+    {
+      "case_id": "ai-library",
+      "catalog_sha256": "aaad5bbbb899d1d97ace3237c1a46c4293c48b91672ee211702bfa4481312066",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "ai-missing",
+      "catalog_sha256": "50943e6580db800e05b4c6f776d411f52706ac0a8b82fa79bde83304b4a0b86d",
+      "reductions": 6,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 1,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "CATALOG_INSUFFICIENT",
+      "witness": [
+        0,
+        1
+      ]
+    },
+    {
+      "case_id": "grid-balance",
+      "catalog_sha256": "a98ffb3ffe4c4fd5e2301fb790dce4418c476194d6aea696f68347aae14fd709",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "grid-site",
+      "catalog_sha256": "3dea2d427b43344b254807353b63a271183a1953dfefcff8e9638ebaf5457383",
+      "reductions": 6,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 1,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "CATALOG_INSUFFICIENT",
+      "witness": [
+        -1,
+        1
+      ]
+    },
+    {
+      "case_id": "grid-completed",
+      "catalog_sha256": "a2c04b1a5736b35f457d348cc64e32a0d15683ff2ab5b742045b9acaa2056662",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "payment-total",
+      "catalog_sha256": "5c7a96234f7c4a57faa8a0c989e25e468821bcea8c08090d67670db693252820",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "education-score",
+      "catalog_sha256": "b2a868c54a1ffbd39735b93d6e502010aa30d860174e906756f0488ddea3b45b",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "conflicting-meter",
+      "catalog_sha256": "6755377be31f0901b008f7efc54f2be3457f4875654f49d3548283b53403c7b1",
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "RECHECK_SOURCE",
+      "witness": [
+        -1,
+        1
+      ]
+    },
+    {
+      "case_id": "network-revision",
+      "catalog_sha256": "2faa6410c025d6b8de34ca7f85de637cd4325c6d2ff0e3c1cb87da0acb34bd46",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    },
+    {
+      "case_id": "climate-reading",
+      "catalog_sha256": "aa85a737e52499efda6d94d06580d968ecdd3895697398af7127a4942dee9b04",
+      "minimum_count": 0,
+      "reductions": 5,
+      "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+      "release_authorized": false,
+      "residual_rank": 0,
+      "schema": "iel-adaptive-evidence/1",
+      "selected": [],
+      "status": "ALREADY_DETERMINED"
+    }
+  ],
+  "schema": "iel-adaptive-evidence-certificate/1",
+  "totals": {
+    "adaptive_fewer": 15,
+    "adaptive_more": 109,
+    "adaptive_reductions": 1225,
+    "exhaustive_reductions": 948
+  }
+}
