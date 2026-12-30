@@ -1,0 +1,19 @@
+name: C-IEL EQL v0.7 verification
+on: [push,pull_request,workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: python -B -m unittest native_eql.test_ciel -v
+      - run: python -B -m native_eql.ciel_policy > /tmp/policy.json && diff -u native_eql/ciel_certificate.json /tmp/policy.json
+      - run: python -B -m native_eql.ciel_transaction native_eql/ciel_tx_fixture.json > /tmp/tx.json && diff -u native_eql/ciel_tx_certificate.json /tmp/tx.json
+      - run: diff -u native_eql/ciel_tx_fixture.json docs/eql-explorer/ciel_tx_fixture.json && node native_eql/test_ciel_browser.cjs

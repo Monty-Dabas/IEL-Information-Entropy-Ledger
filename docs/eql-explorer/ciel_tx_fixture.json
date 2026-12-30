@@ -1,0 +1,69 @@
+{
+  "mode": "local-hardhat-ciel-synthetic",
+  "chainId": 31337,
+  "settlement": "0x610178da211fef7d417bc0e6fed39f05609ad788",
+  "asset": "0x8a791620dd6260079bf849dc5567adc3f2fdc318",
+  "records": [
+    {
+      "index": "1",
+      "actor": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "recipient": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "kind": 1,
+      "amount": "100000000000000000000",
+      "nonce": "0",
+      "evidence": "0x28cc5718705335995ae7c0f173ac811b152f548b2a483ff09587042525f4fa36",
+      "claims": "100000000000000000000",
+      "entropy": "10000000001",
+      "previous": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "head": "0xba6ebd8f6741056408e6f867867a461de2e2c5e6dedab00a1b29af13dedf8e27",
+      "tx": "0x1cd28c9f4569a44ab60cd159fd0cf4828ab081c330eaa31eaf0ae0e5c026943d",
+      "block": "20",
+      "logIndex": "1"
+    },
+    {
+      "index": "2",
+      "actor": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "recipient": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "kind": 2,
+      "amount": "37000000000000000000",
+      "nonce": "1",
+      "evidence": "0xe41f7280adb8fcc9681c845c1324fbb65435223d39a0611ab7115a5cc7847342",
+      "claims": "100000000000000000000",
+      "entropy": "16082762532",
+      "previous": "0xba6ebd8f6741056408e6f867867a461de2e2c5e6dedab00a1b29af13dedf8e27",
+      "head": "0x3ba7b0be464c41ec3cf7f18e8f1b5dc6c988b137c571fd4746023118251214de",
+      "tx": "0x232dce9bcca1f39aba2acd4d274c805854ff7906baa97036e636c11c1c317ec6",
+      "block": "23",
+      "logIndex": "0",
+      "ciel": {
+        "sourceEvidence": "0x28cc5718705335995ae7c0f173ac811b152f548b2a483ff09587042525f4fa36",
+        "senderBefore": "100000000000000000000",
+        "recipientBefore": "0",
+        "priorHead": "0xba6ebd8f6741056408e6f867867a461de2e2c5e6dedab00a1b29af13dedf8e27",
+        "certificate": "0xe41f7280adb8fcc9681c845c1324fbb65435223d39a0611ab7115a5cc7847342"
+      }
+    },
+    {
+      "index": "3",
+      "actor": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "recipient": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+      "kind": 3,
+      "amount": "12000000000000000000",
+      "nonce": "0",
+      "evidence": "0x28cc5718705335995ae7c0f173ac811b152f548b2a483ff09587042525f4fa36",
+      "claims": "88000000000000000000",
+      "entropy": "19546864148",
+      "previous": "0x3ba7b0be464c41ec3cf7f18e8f1b5dc6c988b137c571fd4746023118251214de",
+      "head": "0x8bc061c12d220388651d6a47c980c61f3fdc935deeb33b68300c85f7681a96d5",
+      "tx": "0xffafa5fad6caff22c13cec8f9dfd4cea48ec06ca81442a19df4398449ee844ef",
+      "block": "26",
+      "logIndex": "1"
+    }
+  ],
+  "checkpoint": {
+    "head": "0x8bc061c12d220388651d6a47c980c61f3fdc935deeb33b68300c85f7681a96d5",
+    "sequence": "3",
+    "claims": "88000000000000000000",
+    "vaultBalance": "88000000000000000000"
+  }
+}

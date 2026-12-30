@@ -1,0 +1,26 @@
+{
+  "balances": {
+    "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": "25000000000000000000",
+    "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": "63000000000000000000"
+  },
+  "certificates": [
+    {
+      "index": 2,
+      "onchain_certificate": "0xe41f7280adb8fcc9681c845c1324fbb65435223d39a0611ab7115a5cc7847342",
+      "recipient_after": "37000000000000000000",
+      "sender_after": "63000000000000000000",
+      "typed_verdict": "FORCED"
+    }
+  ],
+  "chainId": 31337,
+  "checkpoint_authenticated": false,
+  "claims": "88000000000000000000",
+  "head": "0x8bc061c12d220388651d6a47c980c61f3fdc935deeb33b68300c85f7681a96d5",
+  "iel_head": "ab1942b3ec7231faa1c3710e9c2c65327417b8c101427a4a2bffff7a49287a38",
+  "mode": "local-hardhat-ciel-synthetic",
+  "state": {
+    "E": 19546864148,
+    "I": 1,
+    "theta": 3
+  }
+}
