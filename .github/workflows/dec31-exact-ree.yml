@@ -1,0 +1,21 @@
+name: Dec31 exact recognition REE replay
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Exact offline replays
+        run: |
+          python -B -m covariant.application_gate check
+          python -B -m covariant.affine_ree
+          python -OB -m covariant.affine_ree
+          python -B -m unittest native_eql.test_ciel
