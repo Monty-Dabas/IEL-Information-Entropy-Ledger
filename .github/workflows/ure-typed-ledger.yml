@@ -1,0 +1,18 @@
+name: URE typed ledger and causal guarded replay
+on: [push, pull_request]
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 7395555bbcca362abc59c07873c42e2aefee1aed
+          path: _ure_core
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: PYTHONPATH="$PWD/_ure_core:$PWD" python -Bm native_eql.ure_replay --verify
+      - run: PYTHONPATH="$PWD/_ure_core:$PWD" python -OBm native_eql.ure_replay --verify
