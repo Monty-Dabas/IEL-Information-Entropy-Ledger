@@ -1,5 +1,7 @@
 # IEL-1: Don't Trust the Ledger. Replay It.
 
+**31 December — [URE v1.1 typed C-IEL and relational logic](native_eql/URE_TYPED.md).** 15 exact local receipt arithmetic outputs, 1,557 guarded state/event checks, 38,304 complete legal orders against exhaustive permutations; distinct ordered hashes retained. No network transport, consensus or payment authorization.
+
 **31 December — [RSE v0.2 modular evidence telemetry](covariant/crd_checkpoint/MODULAR_GRID.md).** Exact signed reduction-count metric reconstruction for all 127 frozen records, 128 occupied bins and rank 127; direct vector ties. Record identity negative control; no consensus, receipt or authorization change.
 
 **[31 December — streaming evidence checkpoint](covariant/crd_checkpoint/STREAMING.md).** Exact append-only relative histogram and ordered head, matched against the frozen evidence corpus for every prefix split. Independently authenticated checkpoint required; no ledger consensus or settlement change.

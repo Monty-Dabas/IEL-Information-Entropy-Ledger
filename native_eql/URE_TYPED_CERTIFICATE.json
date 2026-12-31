@@ -1,0 +1,31 @@
+{
+  "authorization": false,
+  "causal_guarded": {
+    "complete_orders": 38304,
+    "distinct_receipt_heads_retained": true,
+    "events": 9,
+    "guarded_classes": 173,
+    "matched_transition_checks": 1557,
+    "network_transport_implemented": false,
+    "permutation_oracle": 362880,
+    "reachable_states": 173
+  },
+  "fixture_sha256": "37d9d582da65e4950614f79241f6e010ee61e14702e5f07fc5df446ee118d91b",
+  "legacy_receipt_refusals": 3,
+  "live_finality_verified": false,
+  "schema": "iel-ure-typed/1",
+  "typed_arithmetic": {
+    "authorization": false,
+    "balances": {
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": "25000000000000000000",
+      "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": "63000000000000000000"
+    },
+    "claims": "88000000000000000000",
+    "nonces": {
+      "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": "1",
+      "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": "2"
+    },
+    "pre_rank": 6,
+    "scalar_comparisons": 15
+  }
+}
