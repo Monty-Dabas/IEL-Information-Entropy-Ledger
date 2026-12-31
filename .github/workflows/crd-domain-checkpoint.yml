@@ -1,0 +1,26 @@
+name: CRD domain checkpoint replay
+on:
+  pull_request:
+    paths:
+      - 'covariant/crd_checkpoint/**'
+      - 'covariant/examples/applications/adaptive_certificate.json'
+      - '.github/workflows/crd-domain-checkpoint.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'covariant/crd_checkpoint/**'
+      - 'covariant/examples/applications/adaptive_certificate.json'
+      - '.github/workflows/crd-domain-checkpoint.yml'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python -B covariant/crd_checkpoint/replay.py
+          python -OB covariant/crd_checkpoint/replay.py

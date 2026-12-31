@@ -1,0 +1,23 @@
+{
+  "category_order": [
+    "acquire",
+    "zero",
+    "blind"
+  ],
+  "chronology_reconstructible": false,
+  "counts": [
+    50,
+    43,
+    34
+  ],
+  "matched_conventional_bytes": 16,
+  "physical_joules_measured": false,
+  "raw_payload_bytes": 24,
+  "relative_payload_bytes": 16,
+  "relative_rank": 2,
+  "release_authorized": false,
+  "schema": "crd-domain-checkpoint/1",
+  "shared_metadata_excluded": true,
+  "source_sha256": "f712bf901a9b710f74de257e754d9abdbcd380fc612fee8b23586a1a5e0fff2f",
+  "total": 127
+}
