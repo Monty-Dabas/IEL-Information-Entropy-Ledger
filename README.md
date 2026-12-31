@@ -215,3 +215,6 @@ This is an experimental research release: a local audit-trail implementation, no
 The public release excludes complete patent specifications, unpublished claim strategy, private notebooks and ledgers, confidential research files, local paths, credentials, keys, deployment configuration, and undisclosed hardware embodiments. See [PATENT_NOTICE.md](PATENT_NOTICE.md) and [docs/PUBLIC_RELEASE_BOUNDARY.md](docs/PUBLIC_RELEASE_BOUNDARY.md).
 
 Publication and citation name: **Monty Dabas**. Legal rights holder: **Parveen**. Release label: `v1.0.0`.
+
+
+**[31 December — Circular recognition checkpoint pilot](covariant/crd_checkpoint/README.md).** Exact relative additive checkpoints of declared categories, matched conventional omit-last comparison, negative controls and certificate. Counts of acquire, zero and blind outcomes from the existing 127 synthetic planner cases. No ledger transaction, signature, nonce, balance, double-spend or receipt history is reconstructed. No physical energy saving claimed.
