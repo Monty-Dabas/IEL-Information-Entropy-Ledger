@@ -1,0 +1,20 @@
+{
+  "authorization": false,
+  "changed_record_id_invisible": true,
+  "coefficient_energy": "16263",
+  "coefficient_energy_upper": "135686252",
+  "grid": [
+    63,
+    65
+  ],
+  "inverse_energy_factor": 4033,
+  "limits": "Exact reduction-count telemetry only; not ledger identity, authorization, consensus, balances, transactions or physical energy.",
+  "matched_direct_values": 127,
+  "minimum_channels": 127,
+  "occupied_bins": 128,
+  "rank": 127,
+  "records": 127,
+  "signed_total": "277",
+  "source_sha256": "f712bf901a9b710f74de257e754d9abdbcd380fc612fee8b23586a1a5e0fff2f",
+  "status": "PASS"
+}

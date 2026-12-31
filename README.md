@@ -1,5 +1,7 @@
 # IEL-1: Don't Trust the Ledger. Replay It.
 
+**31 December — [RSE v0.2 modular evidence telemetry](covariant/crd_checkpoint/MODULAR_GRID.md).** Exact signed reduction-count metric reconstruction for all 127 frozen records, 128 occupied bins and rank 127; direct vector ties. Record identity negative control; no consensus, receipt or authorization change.
+
 **[31 December — streaming evidence checkpoint](covariant/crd_checkpoint/STREAMING.md).** Exact append-only relative histogram and ordered head, matched against the frozen evidence corpus for every prefix split. Independently authenticated checkpoint required; no ledger consensus or settlement change.
 
 **[31 December — chart-invariant evidence and REE](covariant/AFFINE_REE.md).** All 12 existing typed evidence decisions survive exact signed affine transport; minimum-catalog choices match exhaustive reference. Adaptive reductions: 69 versus 30 rank calls; no cost advantage or physical joules claimed. [Exact certificate](covariant/AFFINE_REE_CERTIFICATE.json).
