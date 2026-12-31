@@ -116,7 +116,8 @@ python -B -m unittest native_eql.test_ciel
 19 synthetic packet cases: 7 admitted (including HOLD), 12 negative controls;
 3,768 compatible finite grid points checked. Contract independently replays
 all 19 Python case packets. Local three-operation receipt replay, both
-Python and browser v2 verifier, and negative controls. No public Sepolia
-receipts, independent security assessment, production allocation or true
-demand calibration are asserted. Sepolia deployment requires signer,
-test gas, independent reporters and verified address; no mainnet allowed.
+Python and browser v2 verifier, and negative controls. These synthetic tests are not public receipts, independent security assessment, production allocation or true demand calibration. No mainnet deployment is authorized by this profile.
+
+## Public testnet deployment evidence
+
+Public Sepolia deployment (chain 11155111): tEQL7 [token](https://sepolia.etherscan.io/address/0x177d03a42a143bd4174998f2498401966041a412) ([creation](https://sepolia.etherscan.io/tx/0x7c1ca1ebe665483057a11a16888bbd1e1434ac87af1789a9574297524f4f5996), block 12444731), [settlement](https://sepolia.etherscan.io/address/0xad3c6df363de19ca863adddc629f725eb15fc5e9) ([creation](https://sepolia.etherscan.io/tx/0xb727efeb97de7d876efab48d8d6700ff17fb14411b8be40cf154dafba3dbc124), block 12444777). Deployment record and runtime bytecode checks: [Equilibria public release](https://github.com/Monty-Dabas/equilibria-protocol/tree/e99f3fe294dc4b55279f1df36c67f4e13651b6f4). 1,000 initial tEQL7, 1,000,000 test cap; no real monetary value. Ethereum testnet settlement is not independent IEL consensus, a production bridge, mainnet EQL, or independent explorer source verification.

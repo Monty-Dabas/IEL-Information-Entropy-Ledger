@@ -1,0 +1,126 @@
+{
+  "negative_controls": 2,
+  "records": [
+    {
+      "case": "ai-library",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "ai-library",
+      "decision": "REJECT_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "ai-missing",
+      "decision": "REQUEST_EVIDENCE",
+      "matched_exhaustive_rank_calls": 6,
+      "original_reductions": 10,
+      "rank_deficit": 1,
+      "selected_indices": [
+        1
+      ],
+      "transported_reductions": 10
+    },
+    {
+      "case": "grid-balance",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "grid-site",
+      "decision": "REQUEST_EVIDENCE",
+      "matched_exhaustive_rank_calls": 4,
+      "original_reductions": 9,
+      "rank_deficit": 1,
+      "selected_indices": [
+        0
+      ],
+      "transported_reductions": 9
+    },
+    {
+      "case": "grid-completed",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "payment-total",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "payment-total",
+      "decision": "REJECT_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "education-score",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "conflicting-meter",
+      "decision": "RECHECK_SOURCE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "network-revision",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    },
+    {
+      "case": "climate-reading",
+      "decision": "RELEASE_TYPED_VALUE",
+      "matched_exhaustive_rank_calls": 2,
+      "original_reductions": 5,
+      "rank_deficit": 0,
+      "selected_indices": [],
+      "transported_reductions": 5
+    }
+  ],
+  "ree": {
+    "adaptive_reductions": 69,
+    "matched_exhaustive_rank_calls": 30,
+    "physical_joules_measured": false
+  },
+  "registry_sha256": "732d68dd7b35eaf388ad558931a91baee6225e0110a822765e317fff2ee0179f",
+  "release_authorized": false,
+  "requests_sha256": "7bbaa4d5268612b753114561ead2951e658f7377f1e4e968bf6b988eb25f7eef",
+  "schema": "iel-affine-ree/1"
+}
