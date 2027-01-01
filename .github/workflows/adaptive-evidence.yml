@@ -24,3 +24,14 @@ jobs:
           python -OB -m covariant.test_adaptive_evidence > /tmp/adaptive-optimized.json
           cmp /tmp/adaptive-normal.json /tmp/adaptive-optimized.json
           cmp /tmp/adaptive-normal.json covariant/examples/applications/adaptive_certificate.json
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/Recognition-Kernel-Framework
+          ref: 836b3e3b48605492ac3c52ea80b1e18ba8af4a9b
+          path: pinned-rkf
+          persist-credentials: false
+      - env:
+          IEL_RKF_ROOT: ${{ github.workspace }}/pinned-rkf
+        run: |
+          python -B -m unittest covariant.test_ure_evidence
+          python -OB -m unittest covariant.test_ure_evidence
