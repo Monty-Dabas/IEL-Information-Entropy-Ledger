@@ -1,5 +1,7 @@
 # IEL-1: Don't Trust the Ledger. Replay It.
 
+**1 January — [Connect IEL to the current recognition engine](covariant/APPLICATION_GATE.md#use-the-shared-recognition-engine-to-select-the-next-observation).** Optional operator-selected PDRC planning on existing evidence contracts; selects the next missing reading without releasing an unsupported value. The existing gate, ledger and receipts are unchanged.
+
 **31 December — [URE v1.1 typed C-IEL and relational logic](native_eql/URE_TYPED.md).** 15 exact local receipt arithmetic outputs, 1,557 guarded state/event checks, 38,304 complete legal orders against exhaustive permutations; distinct ordered hashes retained. No network transport, consensus or payment authorization.
 
 **31 December — [RSE v0.2 modular evidence telemetry](covariant/crd_checkpoint/MODULAR_GRID.md).** Exact signed reduction-count metric reconstruction for all 127 frozen records, 128 occupied bins and rank 127; direct vector ties. Record identity negative control; no consensus, receipt or authorization change.
