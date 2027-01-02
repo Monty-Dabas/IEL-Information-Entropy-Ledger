@@ -1,0 +1,12 @@
+name: Knowledge receipt
+on: [push, pull_request]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_knowledge_receipt
+      - run: python -O -m unittest test_knowledge_receipt
