@@ -234,3 +234,18 @@ Publication and citation name: **Monty Dabas**. Legal rights holder: **Parveen**
 
 
 **[31 December — Circular recognition checkpoint pilot](covariant/crd_checkpoint/README.md).** Exact relative additive checkpoints of declared categories, matched conventional omit-last comparison, negative controls and certificate. Counts of acquire, zero and blind outcomes from the existing 127 synthetic planner cases. No ledger transaction, signature, nonce, balance, double-spend or receipt history is reconstructed. No physical energy saving claimed.
+
+
+## Sovereign Curvature Safety (SCS-10) — shared SDK review candidate
+
+The [pinned shared reference SDK](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/a02ce2868fe0b319c833569649f3e106fe3b68c7) includes a mathematical code-to-model refinement proof for a fictional-unit local journal: exact scoped local authorization, reserve/conservation and at-most-once settlement are invariant against arbitrary quantum-generated public byte inputs, assuming complete mediation and an independently protected non-rollbackable root. No public cryptographic hardness assumption is used. This is not a claim that all cryptography is unbreakable, or that this repository's existing protocols, physical devices, wallets or deployed systems have been migrated or certified. No production state changes are made.
+
+[Proof and assumptions](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/a02ce2868fe0b319c833569649f3e106fe3b68c7/sdk/SOVEREIGN_SAFETY.md) · [Local author replay evidence and adverse controls](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/a02ce2868fe0b319c833569649f3e106fe3b68c7/sdk/SOVEREIGN_SAFETY_VERIFICATION.json) · [Central SDK PR #82](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/82).
+
+Review with Python 3.12. Check out the central SDK at `a02ce2868fe0b319c833569649f3e106fe3b68c7` in a separate directory, then from this repository's root run:
+
+```sh
+PYTHONPATH=/absolute/path/to/central-sdk python3.12 -B scs_sdk_check.py
+```
+
+This entry point replays the same pinned central module, not a replacement or proof of this domain's existing runtime. Third-party evaluation remains independent. Existing cryptography, deployed balances, notices and permission boundaries remain unchanged.
